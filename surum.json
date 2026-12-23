@@ -1,18 +1,14 @@
 {
-  "surum": "2.0.22",
-  "dosya": "MyClub-2.0.22.apk",
+  "surum": "2.0.23",
+  "dosya": "MyClub-2.0.23.apk",
   "boyut": 33045135,
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-24",
   "yeni": {
     "tr": [
-      "MYDROP sona kadar açılınca davullar birbirine karışmıyor, trampet düzenli çalıyor",
-      "MYDROP'ta en kısa tekrar 1/8 vuruş, yükseliş daha temiz",
-      "ORİ-X'te darbukanın bası, parçanın davulu güçlüyken geri çekiliyor"
+      "Ayarlar'ın en altına Gizlilik düğmesi eklendi, gizlilik sayfasını açar"
     ],
     "en": [
-      "MYDROP fully open keeps the drums clear, with a steady snare",
-      "MYDROP's shortest repeat is now 1/8 beat, for a cleaner rise",
-      "ORİ-X: the darbuka's bass steps back when the track's drums are strong"
+      "Privacy button added at the bottom of Settings, opens the privacy page"
     ]
   }
 }
