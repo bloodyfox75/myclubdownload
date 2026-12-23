@@ -1,6 +1,18 @@
 {
-  "surum": "2.0.20",
-  "dosya": "MyClub-2.0.20.apk",
-  "boyut": 32979599,
-  "tarih": "2026-12-23"
+  "surum": "2.0.21",
+  "dosya": "MyClub-2.0.21.apk",
+  "boyut": 33045135,
+  "tarih": "2026-12-23",
+  "yeni": {
+    "tr": [
+      "Dalga ve jog, giriş seviyesi tabletlerde daha akıcı",
+      "Zayıf cihazlarda görüntü kendini ayarlıyor, ses ve düzen aynı kalıyor",
+      "Güncelleme notları eklendi, Ayarlar'dan da okunuyor"
+    ],
+    "en": [
+      "Smoother waveforms and jogs on entry-level tablets",
+      "On weaker devices the picture adjusts itself; sound and layout stay the same",
+      "Release notes added, also in Settings"
+    ]
+  }
 }
