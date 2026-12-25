@@ -1,14 +1,24 @@
 {
-  "surum": "2.0.23",
-  "dosya": "MyClub-2.0.23.apk",
-  "boyut": 33045135,
-  "tarih": "2026-12-24",
+  "surum": "2.0.24",
+  "dosya": "MyClub-2.0.24.apk",
+  "boyut": 33618575,
+  "tarih": "2026-12-25",
   "yeni": {
     "tr": [
-      "Ayarlar'ın en altına Gizlilik düğmesi eklendi, gizlilik sayfasını açar"
+      "Dalga formu yenilendi: 3Band ve RGB görünümü, vuruşlar daha ince ve belirgin; Ayarlar › Ekran › Dalga çizimi'nden seçilir",
+      "Temposu değişen parçalarda grid artık tempoyu izliyor; loop, Jump ve SYNC de. Grid penceresinden elle de bölebilirsin",
+      "Loop, FX, Roll ve Jump pad'lerinin işini sen seçiyorsun: deck dururken pad'deki kaleme dokun. Sekmeye yeniden dokununca dört pad daha gelir",
+      "Kontrolcü takınca ekran değişiyor: büyük dalgalar, parça listesi ve 14 efektli Beat FX. XDJ-RX3 desteği geldi. DDJ-200'de ekran aynı kalır",
+      "DDJ-200'ün pad'leri ekranda açık olan sekmeyi ve senin pad düzenini izliyor",
+      "SFX düğmesine Echo, Space, Crush ve Dub Echo eklendi; SFX ve MASTER düğmeleri ayarlardan ve kulaklıktan uzaklaştı"
     ],
     "en": [
-      "Privacy button added at the bottom of Settings, opens the privacy page"
+      "New waveform look: 3Band and RGB, with slimmer, clearer beats; choose it in Settings › Display › Waveform style",
+      "In tracks that change tempo, the grid now follows it, and so do loops, Jump and SYNC. You can also split it by hand in the Grid window",
+      "You choose what the Loop, FX, Roll and Jump pads do: with the deck stopped, tap the pencil on the pad. Tap the tab again for four more pads",
+      "The screen changes when you plug in a controller: large waveforms, track list and Beat FX with 14 effects. XDJ-RX3 added. No change with the DDJ-200",
+      "DDJ-200 pads follow the tab open on screen and your own pad layout",
+      "Echo, Space, Crush and Dub Echo on the SFX knob; SFX and MASTER moved away from the settings and headphone buttons"
     ]
   }
 }
