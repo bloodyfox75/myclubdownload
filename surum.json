@@ -1,24 +1,16 @@
 {
-  "surum": "2.0.30",
-  "dosya": "MyClub-2.0.30.apk",
+  "surum": "2.0.31",
+  "dosya": "MyClub-2.0.31.apk",
   "boyut": 33995407,
   "tarih": "2026-12-26",
   "yeni": {
     "tr": [
-      "Ayarlar yenilendi: her başlık neon ikonlu bir kutu ve kendi penceresinde açılıyor, Geri ile başlıklara dönüyorsun",
-      "Ayın parçaları: her ayın başında geçen ay en çok çaldığın 10 parça çıkar, istersen resim olarak paylaşırsın; liste yalnız cihazında durur (Ayarlar)",
-      "26 yeni cihaz için hazır eşleme: DDJ-FLX10, GRV6, REV5, REV7, RB, SX ve SB serisi, XDJ-AZ, XZ, RX, OPUS-QUAD, OMNIS-DUO ve diğerleri (deneysel)",
-      "Ayarlar › Kontrolcü'de yeni sekme: Desteklenen (Deneysel) Cihazlar",
-      "Grid çizgileri vuruşların başına çok daha iyi oturuyor; bazı parçalarda yanlış bulunan tempo da düzeldi",
-      "Dalga formu daha temiz: bas dolu, hi-hat'ler seçiliyor, vuruşlar grid çizgisinde başlıyor"
+      "Ayın parçaları resmi artık Instagram'da ve diğer uygulamalarda resim olarak paylaşılıyor",
+      "Kontrolcü listesinde ve bağlantı yazısında cihazların yalnız model adı görünüyor"
     ],
     "en": [
-      "New Settings: every section is a tile with a neon icon and opens in its own window; Back returns to the sections",
-      "Tracks of the month: each month you see the 10 tracks you played most last month and can share them as a picture; the list stays on your device (Settings)",
-      "Ready mappings for 26 more devices: DDJ-FLX10, GRV6, REV5, REV7, RB, SX and SB series, XDJ-AZ, XZ, RX, OPUS-QUAD, OMNIS-DUO and others (experimental)",
-      "New tab in Settings › Controller: Supported (Experimental) Devices",
-      "Grid lines sit much closer to the start of the beats, and some tracks with a wrong tempo are fixed",
-      "Cleaner waveform: solid bass, visible hi-hats, and hits that start on the grid line"
+      "The Tracks of the month picture is now shared as a picture to Instagram and other apps",
+      "The controller list and the connection message now show only the model name of a device"
     ]
   }
 }
